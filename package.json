@@ -1,0 +1,21 @@
+{
+  "name": "question-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -C client build && pnpm -C server build",
+    "start": "pnpm --filter server start",
+    "dev:client": "pnpm -C client dev",
+    "dev:server": "pnpm -C server dev",
+    "build:client": "pnpm -C client build",
+    "build:server": "pnpm -C server build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
